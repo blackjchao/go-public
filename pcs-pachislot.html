@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <!--
 ICD-10-PCS 查詢機・拉霸機版（pcs-pachislot.html）
-版本：v1.6（2026-12-29）
+版本：v1.7（2026-12-29）
 資料來源：CMS ICD-10-PCS 2023 年版代碼表（78,530 碼）
 　　　　　CMS 2023 年版 ICD-10-PCS Official Guidelines for Coding and Reporting（www.cms.gov）
 　　　　　以上 CMS 資料為美國政府公開資料，不在本授權範圍內
@@ -1532,6 +1532,7 @@ function pull(){
   setParty(true);
   sound('pull');
   startTicks();
+  elPq.value = '';              // v1.7：拉桿啟動轉動時清空搜尋欄
   spinTo(randomCode());
 }
 // 最後一個滾輪停下後（spinTo 的計時結束時呼叫）
