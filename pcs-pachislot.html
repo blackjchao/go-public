@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <!--
 ICD-10-PCS 查詢機・拉霸機版（pcs-pachislot.html）
-版本：v1.5（2026-12-26）
+版本：v1.6（2026-12-29）
 資料來源：CMS ICD-10-PCS 2023 年版代碼表（78,530 碼）
 　　　　　CMS 2023 年版 ICD-10-PCS Official Guidelines for Coding and Reporting（www.cms.gov）
 　　　　　以上 CMS 資料為美國政府公開資料，不在本授權範圍內
@@ -760,12 +760,6 @@ or prevents a physiological function but does not physically take the place of a
               <li>代碼：美國聯邦醫療保險與醫療補助服務中心（Centers for Medicare &amp; Medicaid Services，CMS）2023 年版 ICD-10-PCS 代碼表（Code Tables），共 78,530 個有效代碼。</li>
               <li>編碼指引：CMS 2023 年版 ICD-10-PCS Official Guidelines for Coding and Reporting 英文原文，收錄於本頁「PCS 編碼指引」。</li>
             </ul>
-            <h4>使用方式</h4>
-            <ul>
-              <li>拉桿隨機：按住右側拉桿的紅色桿頭往下拉，拉過一半再放開，七個滾輪會轉動並依序停在一組隨機的有效代碼；不到一半放開則不會轉動。</li>
-              <li>點選與轉動滾輪：先點一下滾輪設為目前滾輪（連線會移到該滾輪），再上下拖動轉動；每個滾輪只列出依前面已選碼位仍有效的值，改動前面碼位時，後面碼位會清空。</li>
-              <li>搜尋與確定：在搜尋欄輸入代碼或英文關鍵字（多個關鍵字以空白分隔），按「確定」或鍵盤的搜尋鍵；點選一筆結果，七個滾輪會轉到該代碼。</li>
-            </ul>
           </div>
         </details>
       </div>
@@ -1357,7 +1351,7 @@ document.getElementById('pclear').addEventListener('click', function(){
 
 // 拉桿：七個滾輪一起轉，由左到右依序停在一組隨機有效碼；目前滾輪不變
 var SPIN_MS = 800;      // 第 1 個滾輪停下的時間
-var STAGGER = 220;     // 之後每個滾輪晚停的時間
+var STAGGER = 400;     // 之後每個滾輪晚停的時間
 var stopTimers = [];
 var spinTimer = null;
 var spinning = false;   // 隨機轉動中：滾輪、搜尋欄、確定都不起作用；「隨機」與分頁仍可用
